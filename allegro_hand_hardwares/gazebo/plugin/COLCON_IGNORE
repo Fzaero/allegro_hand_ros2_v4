@@ -1,0 +1,2 @@
+# Gazebo physics plugin excluded for hardware/RViz workspace.
+# Remove this file to build the plugin again.
